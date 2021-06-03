@@ -1,0 +1,5 @@
+Welcome to the Python Programming Puzzles wiki!
+
+Here you will find more details about [how to use the dataset](docs).
+
+We also have a list of [puzzles that would be nice to add](to_add).
