@@ -1,0 +1,1 @@
+This page will have detailed instructions on how to add puzzles.
