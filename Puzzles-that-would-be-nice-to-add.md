@@ -16,6 +16,8 @@
 * Erdos discrepency problem
 * [Stable marriage](https://en.wikipedia.org/wiki/Stable_marriage_problem)
 * [Stable roommates](https://en.wikipedia.org/wiki/Stable_roommates_problem)
+* [Pell's equation](https://en.wikipedia.org/wiki/Pell%27s_equation), find an integer solution to x^2 - n y^2 = 1
+
 * [Prouhet–Tarry–Escott problem](https://en.wikipedia.org/wiki/Prouhet%E2%80%93Tarry%E2%80%93Escott_problem)
 * [Simple calculus maximizing a 1-d function](https://en.wikipedia.org/wiki/Regiomontanus%27_angle_maximization_problem)
 * [Block stacking problem](https://en.wikipedia.org/wiki/Block-stacking_problem) get creative!
