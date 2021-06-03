@@ -1,4 +1,3 @@
-# Puzzles that would be nice to add:
 * SET game puzzles
      * Find all sets
      * Find 20 cards with no set
